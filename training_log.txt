@@ -1,0 +1,56 @@
+﻿train=(32760, 345) test=(8190, 345) actives(train)=1141 actives(test)=285
+[skip] Logistic Regression (cached)
+
+=== KNN ===
+baseline  AUC=0.808 F1=0.202  (4s)
+tuned     AUC=0.818 F1=0.180 cvAUC=0.804 best={'clf__n_neighbors': 15, 'clf__weights': 'distance'} (54s)
+
+=== Naive Bayes ===
+baseline  AUC=0.705 F1=0.148  (2s)
+tuned     AUC=0.705 F1=0.148 cvAUC=0.725 best={'clf__var_smoothing': 1e-09} (10s)
+
+=== Decision Tree (ID3-style, entropy) ===
+baseline  AUC=0.687 F1=0.260  (4s)
+tuned     AUC=0.707 F1=0.282 cvAUC=0.712 best={'clf__max_depth': 20, 'clf__min_samples_leaf': 20} (29s)
+
+=== Decision Tree (CART, gini) ===
+baseline  AUC=0.685 F1=0.247  (4s)
+tuned     AUC=0.731 F1=0.267 cvAUC=0.723 best={'clf__max_depth': 20, 'clf__min_samples_leaf': 20} (26s)
+
+=== SVM (RBF) ===
+baseline  AUC=0.823 F1=0.478  (52s)
+tuned     AUC=0.823 F1=0.478 cvAUC=0.802 best={'clf__C': 1.0, 'clf__gamma': 'scale'} (317s)
+
+=== Random Forest ===
+baseline  AUC=0.835 F1=0.495  (17s)
+tuned     AUC=0.835 F1=0.495 cvAUC=0.829 best={'clf__max_depth': None, 'clf__min_samples_leaf': 1} (84s)
+
+=== AdaBoost ===
+baseline  AUC=0.760 F1=0.285  (23s)
+tuned     AUC=0.802 F1=0.377 cvAUC=0.777 best={'clf__learning_rate': 1.0, 'clf__n_estimators': 300} (530s)
+
+=== Gradient Boosting ===
+baseline  AUC=0.772 F1=0.366  (53s)
+tuned     AUC=0.825 F1=0.481 cvAUC=0.816 best={'clf__max_depth': 5, 'clf__n_estimators': 200} (590s)
+
+=== MLP (Neural Network) ===
+baseline  AUC=0.826 F1=0.449  (7s)
+tuned     AUC=0.827 F1=0.445 cvAUC=0.796 best={'clf__alpha': 0.0001, 'clf__hidden_layer_sizes': (64,)} (52s)
+
+=== Extra Trees [bonus] ===
+baseline  AUC=0.838 F1=0.506  (26s)
+tuned     AUC=0.826 F1=0.487 cvAUC=0.829 best={'clf__max_depth': 15, 'clf__min_samples_leaf': 3} (124s)
+
+=== HistGradientBoosting [bonus] ===
+baseline  AUC=0.815 F1=0.489  (8s)
+tuned     AUC=0.815 F1=0.489 cvAUC=0.818 best={'clf__learning_rate': 0.1, 'clf__max_leaf_nodes': 31} (54s)
+
+=== XGBoost [bonus] ===
+baseline  AUC=0.820 F1=0.523  (23s)
+tuned     AUC=0.826 F1=0.509 cvAUC=0.826 best={'clf__learning_rate': 0.05, 'clf__max_depth': 6} (136s)
+
+=== LightGBM [bonus] ===
+baseline  AUC=0.836 F1=0.524  (13s)
+tuned     AUC=0.827 F1=0.489 cvAUC=0.826 best={'clf__learning_rate': 0.05, 'clf__num_leaves': 31} (78s)
+
+ALL DONE
