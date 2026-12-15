@@ -1,0 +1,9 @@
+{
+  "raw_rows": 41127,
+  "clean_rows": 40950,
+  "n_descriptors": 217,
+  "n_fingerprint_bits": 128,
+  "descriptors_with_missing": 13,
+  "missing_cells_in_features": 16001,
+  "rows_with_any_missing_descriptor": 3103
+}
