@@ -1,0 +1,44 @@
+{
+  "model": "KNN",
+  "bonus": false,
+  "baseline_test": {
+    "Accuracy": 0.8074481074481075,
+    "Precision": 0.11775147928994083,
+    "Recall": 0.6982456140350877,
+    "F1": 0.20151898734177215,
+    "ROC-AUC": 0.8077621314513355,
+    "PR-AUC": 0.19007417543411054,
+    "MCC": 0.23079639180812248,
+    "Balanced Acc": 0.7548154066380373
+  },
+  "tuned_test": {
+    "Accuracy": 0.7724053724053724,
+    "Precision": 0.10266733769501761,
+    "Recall": 0.7157894736842105,
+    "F1": 0.1795774647887324,
+    "ROC-AUC": 0.8182327418800004,
+    "PR-AUC": 0.3384277701062932,
+    "MCC": 0.20959396163884428,
+    "Balanced Acc": 0.7451180132494424
+  },
+  "cv_roc_auc_mean": 0.8039556837310661,
+  "cv_roc_auc_std": 0.01784474645036697,
+  "best_params": {
+    "n_neighbors": 15,
+    "weights": "distance"
+  },
+  "grid": {
+    "n_neighbors": [
+      "5",
+      "15",
+      "31"
+    ],
+    "weights": [
+      "uniform",
+      "distance"
+    ]
+  },
+  "n_fits": 18,
+  "baseline_seconds": 4.066253662109375,
+  "tuning_seconds": 53.83177161216736
+}
