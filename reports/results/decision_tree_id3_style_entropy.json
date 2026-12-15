@@ -1,0 +1,44 @@
+{
+  "model": "Decision Tree (ID3-style, entropy)",
+  "bonus": false,
+  "baseline_test": {
+    "Accuracy": 0.9118437118437118,
+    "Precision": 0.1837916063675832,
+    "Recall": 0.4456140350877193,
+    "F1": 0.26024590163934425,
+    "ROC-AUC": 0.6871333932554347,
+    "PR-AUC": 0.10119193862053182,
+    "MCC": 0.24678227013509368,
+    "Balanced Acc": 0.6871333932554347
+  },
+  "tuned_test": {
+    "Accuracy": 0.9345543345543346,
+    "Precision": 0.227765726681128,
+    "Recall": 0.3684210526315789,
+    "F1": 0.28150134048257375,
+    "ROC-AUC": 0.7069775957921369,
+    "PR-AUC": 0.19410292774817708,
+    "MCC": 0.25714780441747703,
+    "Balanced Acc": 0.6616931322613935
+  },
+  "cv_roc_auc_mean": 0.7122766972726496,
+  "cv_roc_auc_std": 0.004969245549938335,
+  "best_params": {
+    "max_depth": 20,
+    "min_samples_leaf": 20
+  },
+  "grid": {
+    "max_depth": [
+      "5",
+      "10",
+      "20"
+    ],
+    "min_samples_leaf": [
+      "5",
+      "20"
+    ]
+  },
+  "n_fits": 18,
+  "baseline_seconds": 3.8757033348083496,
+  "tuning_seconds": 28.505608081817627
+}
