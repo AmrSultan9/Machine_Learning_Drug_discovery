@@ -1,0 +1,43 @@
+{
+  "model": "Gradient Boosting",
+  "bonus": false,
+  "baseline_test": {
+    "Accuracy": 0.9678876678876679,
+    "Precision": 0.5846153846153846,
+    "Recall": 0.26666666666666666,
+    "F1": 0.36626506024096384,
+    "ROC-AUC": 0.7720341334043521,
+    "PR-AUC": 0.3389325446234785,
+    "MCC": 0.381006807265263,
+    "Balanced Acc": 0.6299177735610373
+  },
+  "tuned_test": {
+    "Accuracy": 0.9697191697191697,
+    "Precision": 0.5958549222797928,
+    "Recall": 0.40350877192982454,
+    "F1": 0.4811715481171548,
+    "ROC-AUC": 0.8250150360087442,
+    "PR-AUC": 0.43411872715063404,
+    "MCC": 0.4755893843825415,
+    "Balanced Acc": 0.6968207996271514
+  },
+  "cv_roc_auc_mean": 0.8156048584482939,
+  "cv_roc_auc_std": 0.01373211779205911,
+  "best_params": {
+    "max_depth": 5,
+    "n_estimators": 200
+  },
+  "grid": {
+    "n_estimators": [
+      "100",
+      "200"
+    ],
+    "max_depth": [
+      "3",
+      "5"
+    ]
+  },
+  "n_fits": 12,
+  "baseline_seconds": 53.16932964324951,
+  "tuning_seconds": 590.0829617977142
+}

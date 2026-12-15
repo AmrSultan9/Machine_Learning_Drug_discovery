@@ -1,0 +1,43 @@
+{
+  "model": "HistGradientBoosting [bonus]",
+  "bonus": true,
+  "baseline_test": {
+    "Accuracy": 0.9706959706959707,
+    "Precision": 0.6216216216216216,
+    "Recall": 0.40350877192982454,
+    "F1": 0.48936170212765956,
+    "ROC-AUC": 0.8149829665878802,
+    "PR-AUC": 0.4472725543400877,
+    "MCC": 0.48676901114938076,
+    "Balanced Acc": 0.6973268084823063
+  },
+  "tuned_test": {
+    "Accuracy": 0.9706959706959707,
+    "Precision": 0.6216216216216216,
+    "Recall": 0.40350877192982454,
+    "F1": 0.48936170212765956,
+    "ROC-AUC": 0.8149829665878802,
+    "PR-AUC": 0.4472725543400877,
+    "MCC": 0.48676901114938076,
+    "Balanced Acc": 0.6973268084823063
+  },
+  "cv_roc_auc_mean": 0.8181969747101414,
+  "cv_roc_auc_std": 0.015850063311614208,
+  "best_params": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 31
+  },
+  "grid": {
+    "learning_rate": [
+      "0.05",
+      "0.1"
+    ],
+    "max_leaf_nodes": [
+      "15",
+      "31"
+    ]
+  },
+  "n_fits": 12,
+  "baseline_seconds": 8.099828243255615,
+  "tuning_seconds": 53.53234910964966
+}
