@@ -1,0 +1,13 @@
+{
+  "raw_rows": 41127,
+  "missing_cells_raw": 0,
+  "invalid_or_trivial_smiles_removed": 9,
+  "rows_changed_by_salt_stripping_or_canonicalisation": 3619,
+  "duplicate_structures_groups": 155,
+  "duplicate_rows_removed": 168,
+  "duplicate_groups_with_conflicting_labels": 16,
+  "clean_rows": 40950,
+  "active": 1426,
+  "inactive": 39524,
+  "active_percent": 3.482
+}
