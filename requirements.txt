@@ -1,0 +1,11 @@
+rdkit
+scikit-learn>=1.5
+pandas
+numpy
+matplotlib
+seaborn
+imbalanced-learn
+xgboost
+lightgbm
+streamlit
+joblib
