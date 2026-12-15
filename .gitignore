@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pyenv/
+data/processed/
+models/*.joblib
+!models/final_model.joblib
+.ipynb_checkpoints/
+.streamlit/
+*.log
