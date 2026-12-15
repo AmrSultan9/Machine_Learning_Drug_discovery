@@ -1,0 +1,43 @@
+{
+  "model": "Extra Trees [bonus]",
+  "bonus": true,
+  "baseline_test": {
+    "Accuracy": 0.9709401709401709,
+    "Precision": 0.6192893401015228,
+    "Recall": 0.4280701754385965,
+    "F1": 0.5062240663900415,
+    "ROC-AUC": 0.8379566563467492,
+    "PR-AUC": 0.46179018342382616,
+    "MCC": 0.5006871261788719,
+    "Balanced Acc": 0.7092912547022204
+  },
+  "tuned_test": {
+    "Accuracy": 0.9709401709401709,
+    "Precision": 0.6312849162011173,
+    "Recall": 0.39649122807017545,
+    "F1": 0.4870689655172414,
+    "ROC-AUC": 0.8259777844357891,
+    "PR-AUC": 0.4490599463970728,
+    "MCC": 0.48651273941878537,
+    "Balanced Acc": 0.6940710409800592
+  },
+  "cv_roc_auc_mean": 0.8292270837946506,
+  "cv_roc_auc_std": 0.011756291285945783,
+  "best_params": {
+    "max_depth": 15,
+    "min_samples_leaf": 3
+  },
+  "grid": {
+    "max_depth": [
+      "15",
+      "None"
+    ],
+    "min_samples_leaf": [
+      "1",
+      "3"
+    ]
+  },
+  "n_fits": 12,
+  "baseline_seconds": 25.55020809173584,
+  "tuning_seconds": 123.91321110725403
+}

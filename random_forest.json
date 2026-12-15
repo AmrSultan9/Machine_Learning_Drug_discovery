@@ -1,0 +1,43 @@
+{
+  "model": "Random Forest",
+  "bonus": false,
+  "baseline_test": {
+    "Accuracy": 0.9708180708180708,
+    "Precision": 0.6223404255319149,
+    "Recall": 0.4105263157894737,
+    "F1": 0.49471458773784355,
+    "ROC-AUC": 0.8345597390059588,
+    "PR-AUC": 0.4556485151681151,
+    "MCC": 0.4913930641161426,
+    "Balanced Acc": 0.7007723293052365
+  },
+  "tuned_test": {
+    "Accuracy": 0.9708180708180708,
+    "Precision": 0.6223404255319149,
+    "Recall": 0.4105263157894737,
+    "F1": 0.49471458773784355,
+    "ROC-AUC": 0.8345597390059588,
+    "PR-AUC": 0.4556485151681151,
+    "MCC": 0.4913930641161426,
+    "Balanced Acc": 0.7007723293052365
+  },
+  "cv_roc_auc_mean": 0.8290619947772692,
+  "cv_roc_auc_std": 0.007057850701990935,
+  "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1
+  },
+  "grid": {
+    "max_depth": [
+      "10",
+      "None"
+    ],
+    "min_samples_leaf": [
+      "1",
+      "5"
+    ]
+  },
+  "n_fits": 12,
+  "baseline_seconds": 17.25711941719055,
+  "tuning_seconds": 84.3659439086914
+}
